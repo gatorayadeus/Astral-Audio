@@ -112,7 +112,7 @@ inline void drawZodiacWheel (juce::Graphics& g, juce::Point<float> c, float R, c
         const float a = ((float) k + 0.5f) * pi / 6.0f;
         const float gx = c.x + std::sin (a) * R * 0.92f;
         const float gy = c.y - std::cos (a) * R * 0.92f;
-        const auto glyph = juce::String::charToString (static_cast<juce_wchar> (0x2648 + k));
+        const auto glyph = juce::String::charToString (static_cast<juce::juce_wchar> (0x2648 + k));
         g.drawText (glyph, juce::Rectangle<float> (28.0f, 28.0f).withCentre ({ gx, gy }), juce::Justification::centred, false);
     }
 }

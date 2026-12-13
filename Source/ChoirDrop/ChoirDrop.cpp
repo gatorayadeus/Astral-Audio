@@ -101,7 +101,7 @@ void drawDoodlePerson (juce::Graphics& g, juce::Point<float> feet, float s, int 
     // notas musicales
     g.setFont (symbolFont (15.0f * s));
     g.setColour (ink.withAlpha (0.35f + 0.55f * mouth));
-    g.drawText (juce::String::charToString (static_cast<juce_wchar> (rng.nextBool() ? 0x266A : 0x266B)),
+    g.drawText (juce::String::charToString (static_cast<juce::juce_wchar> (rng.nextBool() ? 0x266A : 0x266B)),
                 juce::Rectangle<float> (18.0f * s, 18.0f * s).withCentre ({ headC.x + 17.0f * s, headC.y - 14.0f * s }),
                 juce::Justification::centred, false);
 }

@@ -83,7 +83,7 @@ inline juce::String cleanText (const juce::String& raw)
     juce::String out;
     for (int i = 0; i < s.length(); ++i)
     {
-        juce_wchar c = s[i];
+        juce::juce_wchar c = s[i];
         switch ((int) c)
         {
             case 0xe1: case 0xe0: case 0xe4: c = 'a'; break;
@@ -95,7 +95,7 @@ inline juce::String cleanText (const juce::String& raw)
             default: break;
         }
         const bool ok = (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9') || c == '#';
-        out += juce::String::charToString (ok ? c : (juce_wchar) ' ');
+        out += juce::String::charToString (ok ? c : (juce::juce_wchar) ' ');
     }
     return out;
 }
